@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aakash Food Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 20px;
+            background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        }
+
+        h1 {
+            color: #222;
+        }
+
+        .info {
+            margin-bottom: 20px;
+        }
+
+        input {
+            padding: 10px;
+            width: 250px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background: white;
+            margin: 10px;
+            padding: 15px;
+            width: 180px;
+            border-radius: 10px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🍔 Food Website</h1>
+
+    <div class="info">
+        <p><b>Name:</b> Aakash</p>
+        <p><b>Address:</b> Roorkee</p>
+    </div>
+
+    <input type="text" id="search" placeholder="Search food..." onkeyup="searchFood()">
+
+    <div class="container" id="foodList">
+        <div class="card"><h3>Pizza</h3></div>
+        <div class="card"><h3>Burger</h3></div>
+        <div class="card"><h3>Pasta</h3></div>
+        <div class="card"><h3>Sandwich</h3></div>
+        <div class="card"><h3>French Fries</h3></div>
+        <div class="card"><h3>Noodles</h3></div>
+        <div class="card"><h3>Manchurian</h3></div>
+        <div class="card"><h3>Paneer Tikka</h3></div>
+        <div class="card"><h3>Butter Chicken</h3></div>
+        <div class="card"><h3>Biryani</h3></div>
+        <div class="card"><h3>Dal Makhani</h3></div>
+        <div class="card"><h3>Roti</h3></div>
+        <div class="card"><h3>Paratha</h3></div>
+        <div class="card"><h3>Chole Bhature</h3></div>
+        <div class="card"><h3>Idli</h3></div>
+        <div class="card"><h3>Dosa</h3></div>
+        <div class="card"><h3>Samosa</h3></div>
+        <div class="card"><h3>Kachori</h3></div>
+        <div class="card"><h3>Ice Cream</h3></div>
+        <div class="card"><h3>Cake</h3></div>
+    </div>
+
+    <script>
+        function searchFood() {
+            let input = document.getElementById('search').value.toLowerCase();
+            let cards = document.getElementsByClassName('card');
+
+            for (let i = 0; i < cards.length; i++) {
+                let text = cards[i].innerText.toLowerCase();
+                if (text.includes(input)) {
+                    cards[i].style.display = "block";
+                } else {
+                    cards[i].style.display = "none";
+                }
+            }
+        }
+    </script>
+
+</body>
+</html>
